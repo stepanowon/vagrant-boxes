@@ -1,0 +1,26 @@
+{
+    "name":  "stepanowon/ubuntu-26.04",
+    "versions":  [
+                     {
+                         "version":  "20261212.0.0",
+                         "providers":  [
+                                           {
+                                               "name":  "virtualbox",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/ubuntu-26.04-20261212.0.0/cloud-image-ubuntu-26.04-virtualbox-amd64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "48dc5509cfb9045731babcc77ef1e78e5e0de246db342eb4ad5af3714e7c8764",
+                                               "architecture":  "amd64",
+                                               "default_architecture":  true
+                                           },
+                                           {
+                                               "name":  "virtualbox",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/ubuntu-26.04-20261212.0.0/cloud-image-ubuntu-26.04-virtualbox-arm64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "78d560688e02eea635bb6e85ab38d193c1220c6d77bc969c5787202e6a227e5d",
+                                               "architecture":  "arm64",
+                                               "default_architecture":  false
+                                           }
+                                       ]
+                     }
+                 ]
+}
