@@ -1,0 +1,42 @@
+{
+    "name":  "stepanowon/ubuntu-24.04",
+    "versions":  [
+                     {
+                         "version":  "202510.26.0",
+                         "providers":  [
+                                           {
+                                               "name":  "virtualbox",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/v202510.26.0/bento-ubuntu-24.04-virtualbox-amd64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "70fdc74f3be4cfc0bb5aa1b7716e778c64e0fcb185168f6b1c4a2d511a22801d",
+                                               "architecture":  "amd64",
+                                               "default_architecture":  true
+                                           },
+                                           {
+                                               "name":  "virtualbox",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/v202510.26.0/bento-ubuntu-24.04-virtualbox-arm64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "9ad66daadc14fca58724e7bf15e59c63d98c7fa8fb86d6c7b7732fa1d0cb4694",
+                                               "architecture":  "arm64",
+                                               "default_architecture":  false
+                                           },
+                                           {
+                                               "name":  "vmware_desktop",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/v202510.26.0/bento-ubuntu-24.04-vmware-amd64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "2e18cee928a8c65cecaadf9ecf5b7c5d253017690a61906568914e033c6e624b",
+                                               "architecture":  "amd64",
+                                               "default_architecture":  true
+                                           },
+                                           {
+                                               "name":  "vmware_desktop",
+                                               "url":  "https://github.com/stepanowon/vagrant-boxes/releases/download/v202510.26.0/bento-ubuntu-24.04-vmware-arm64.box",
+                                               "checksum_type":  "sha256",
+                                               "checksum":  "c5899c743c423f7413f37598808e7648016a76d1642b7ea0759a44f98c845dfb",
+                                               "architecture":  "arm64",
+                                               "default_architecture":  false
+                                           }
+                                       ]
+                     }
+                 ]
+}
