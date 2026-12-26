@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/freebsd-14",
+  "versions": [
+    {
+      "version": "202510.26.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-freebsd-14-202510.26.0/bento_freebsd-14_202510.26.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "077cfcbe70feb5116a27ea3c623dc9e3f4b7baa8c5e858c1454b3a142fa49893",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-freebsd-14-202510.26.0/bento_freebsd-14_202510.26.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "50486dcebd3fe027d650753ab8a533f7b42cafc752a9bb436b882e5d9ac9672e",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-freebsd-14-202510.26.0/bento_freebsd-14_202510.26.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "d96e4effe5b30097ac3f5401ada5639b9c7118391b1b63e9c47477d081196b15",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-freebsd-14-202510.26.0/bento_freebsd-14_202510.26.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "391ea95b8e684cdd6490b2553b5f3b9a738b2f1457c7781e88b8d84257afa1b9",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

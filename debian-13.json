@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/debian-13",
+  "versions": [
+    {
+      "version": "202510.26.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-debian-13-202510.26.0/bento_debian-13_202510.26.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "495517cc17a77b1fe35d4f62dcd81fb86514648d5a867f7e989491c6bb648d48",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-debian-13-202510.26.0/bento_debian-13_202510.26.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "12e66aa062499a63a8562d8ad6760330d399ad1cb51abbf246651d6fe4e03df1",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-debian-13-202510.26.0/bento_debian-13_202510.26.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "93a4f3092ff73c8a98270ea4f6c22cf6e080e46af32f1c68afbd95a253a5afe0",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-debian-13-202510.26.0/bento_debian-13_202510.26.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "a0f419bbd07a43056c2969810ad4bed472a24333b852f4848755d825d685a5d7",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/centos-stream-10",
+  "versions": [
+    {
+      "version": "202510.26.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-centos-stream-10-202510.26.0/bento_centos-stream-10_202510.26.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "c05587702d2d6dcf0fb2f7d29a70e9bb6713866b226fa5b4680a5cc0ead391cf",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-centos-stream-10-202510.26.0/bento_centos-stream-10_202510.26.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "67133b4b498d8876c8ac7b6547cf7c127d9a6e8e3f0c08a2ee74491a37ccdb86",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-centos-stream-10-202510.26.0/bento_centos-stream-10_202510.26.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "e1f35fc6fe701cc901df354523d088c336e0ae5b09319eb4d9983cedf341c71f",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-centos-stream-10-202510.26.0/bento_centos-stream-10_202510.26.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "3c450e784b553058dbe340fca2428612c12a498517df9a512fbeb1d32054e973",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

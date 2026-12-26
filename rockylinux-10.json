@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/rockylinux-10",
+  "versions": [
+    {
+      "version": "202512.01.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-rockylinux-10-202512.01.0/bento_rockylinux-10_202512.01.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "8aa7f915c7b252955998ede30dd55196e1fbf4d08be481cf1d9d4eb1d7ac7477",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-rockylinux-10-202512.01.0/bento_rockylinux-10_202512.01.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "c0f9e3940fac0633c32215b6b605f3233fe8c9dd37370c6dfe84db24764fd8bd",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-rockylinux-10-202512.01.0/bento_rockylinux-10_202512.01.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "576503abfc1c6c8566281164945d59d1390dc43823696b2a58ccb875d8bf5b0f",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-rockylinux-10-202512.01.0/bento_rockylinux-10_202512.01.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "2363c69355d7b6ffdfb3970f31c1b4214d9092602a4269a2140926a20989b58e",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

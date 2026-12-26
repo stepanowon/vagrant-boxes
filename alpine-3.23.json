@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/alpine-3.23",
+  "versions": [
+    {
+      "version": "20260526",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/rreye-alpine-3.23-20260526/rreye_alpine-3.23_20260526_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "a1281bebd51494d75717f68b0c03f72b66aa1fb358d1e1019d4af22a83f6c7f7",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/rreye-alpine-3.23-20260526/rreye_alpine-3.23_20260526_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "c28edfe5fc8479c0411419f6a8fcd14a644c346ab5dafa86ac60b702993a839e",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/rreye-alpine-3.23-20260526/rreye_alpine-3.23_20260526_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "ec49b4160f0ef3f3caa7d053edd04ca518cbde5c976649a2d80376046820af9b",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/rreye-alpine-3.23-20260526/rreye_alpine-3.23_20260526_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "101101c646276c97ff7b7ba14253c9acb599ff3f437b9b6dcb762d872f3c458c",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/oraclelinux-9",
+  "versions": [
+    {
+      "version": "202510.26.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-oraclelinux-9-202510.26.0/bento_oraclelinux-9_202510.26.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "5aacabd2bf6584f4a2b803560bc879d01777491032b7f8fc3d8daad3082a4127",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-oraclelinux-9-202510.26.0/bento_oraclelinux-9_202510.26.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "ebc39acf851d930e47be225d28665e64abc0a0704546530add5302c6c0cd5cd3",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-oraclelinux-9-202510.26.0/bento_oraclelinux-9_202510.26.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "c3803ab1b037d485610c21880ae926b3c352f50dff391b645eb300f0e805c4a5",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-oraclelinux-9-202510.26.0/bento_oraclelinux-9_202510.26.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "44170fe969ab4f342548eaec5f3d287b234906e8c8676a6bb25d2fe26073f9d1",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

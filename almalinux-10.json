@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/almalinux-10",
+  "versions": [
+    {
+      "version": "202511.25.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-almalinux-10-202511.25.0/bento_almalinux-10_202511.25.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "f5f149b32ba4845d1805f8a1aa45fe10ddd631f96fd0d66940b2a665eb5e02fd",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-almalinux-10-202511.25.0/bento_almalinux-10_202511.25.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "4572d3fb78164d655fbc29efc92905b5d69e1f00d6e20fce860fa8973409e9e0",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-almalinux-10-202511.25.0/bento_almalinux-10_202511.25.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "6632542d03b47bce9a724b0b73c09f03e6905e8acd40b7f0fbc021d209bb8f8e",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-almalinux-10-202511.25.0/bento_almalinux-10_202511.25.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "26013fcbef3f9f300784ed9c3f2880b32f109f806b88449f71e5a2bcc928de7f",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

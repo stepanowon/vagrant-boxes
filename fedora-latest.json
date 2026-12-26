@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/fedora-latest",
+  "versions": [
+    {
+      "version": "202511.16.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-fedora-latest-202511.16.0/bento_fedora-latest_202511.16.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "6d5375d426d914f40c97f0e5fa5731ee0751a51a8a634e910eb04819ceed7249",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-fedora-latest-202511.16.0/bento_fedora-latest_202511.16.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "3bb822182db1e857154a570a70587806bab61b20592ff306f363747c216b5299",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-fedora-latest-202511.16.0/bento_fedora-latest_202511.16.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "14e6bb2dea2fd2fb431bbaa2e97304ccdde91361f9d439d3db3ba60a15a5a49a",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-fedora-latest-202511.16.0/bento_fedora-latest_202511.16.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "477c1362387c2f2e42022aff89c858fdbc6f2434124ed9a78a0b6ab32519cca2",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "stepanowon/opensuse-leap-16.0",
+  "versions": [
+    {
+      "version": "202510.26.0",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-opensuse-leap-16.0-202510.26.0/bento_opensuse-leap-16.0_202510.26.0_virtualbox_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "4029079484026172454d14bde0e3c7b0195e9169bf55ab7009a5b9b71e73b6e9",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "virtualbox",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-opensuse-leap-16.0-202510.26.0/bento_opensuse-leap-16.0_202510.26.0_virtualbox_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "7d276fd0ae08218b82f35c5607a7470fd323658ee0eaff4afea4d140a5323fed",
+          "architecture": "arm64",
+          "default_architecture": false
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-opensuse-leap-16.0-202510.26.0/bento_opensuse-leap-16.0_202510.26.0_vmware_desktop_amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "2b5c2d75789085549b307115608de4d31e82c7c43022f36c0c77b59a3944bf3f",
+          "architecture": "amd64",
+          "default_architecture": true
+        },
+        {
+          "name": "vmware_desktop",
+          "url": "https://github.com/stepanowon/vagrant-boxes/releases/download/bento-opensuse-leap-16.0-202510.26.0/bento_opensuse-leap-16.0_202510.26.0_vmware_desktop_arm64.box",
+          "checksum_type": "sha256",
+          "checksum": "2a8ac543c717e5ebc35625bda835358cb792bf340daf2af1d674508c0d64e93e",
+          "architecture": "arm64",
+          "default_architecture": false
+        }
+      ]
+    }
+  ]
+}
